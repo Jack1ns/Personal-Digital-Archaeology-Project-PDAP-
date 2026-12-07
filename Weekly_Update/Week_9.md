@@ -44,3 +44,20 @@ This is the simplest rack I've noticed being fixed to the ground and a simple re
 
 One common issue with bike racks is the overcrowding, making actually estimating how many bikes can fit in one specific rack a hard question. Lots of racks like the the circular wheel rack cant fit a bike in each location because the handlebars of other bikes get in the way. 
 
+
+figuring out how many bikes can actually fit in a given rack is a hard assumption to make and i have been using educated guesses up until now. I want to try and develop a defined amount of bikes that can fit at each given rack now that I have defined the bike and organized them better. I think for the racks like the Diamond wheel rack lets say and other racks that can be doublesided - if the wheel can go straight through to the other side of the rack whcih would block another bike parking at the same rack from the other side in the same wheel well therefore only one bike can be parked per wheel well. 
+<img width="504" height="349" alt="image" src="https://github.com/user-attachments/assets/69a5f6f9-39fc-4810-a176-556ed1d106b0" />
+
+if all these spots on this rack were to be filled no bikes would fit in from the other side meaning that the max amount of parked bikes for the small diamond rack is 8 - there might be a more efficient way or layout but this is the best of what i could come up with.
+
+For racks like the U shaped ones some are designed really well and there was an obveous design choice to try and optimize bike parking to prevent clutter. the slanted angled U racks make a V shape for the bike to go into and creates one on the opposite side as well. <img width="455" height="304" alt="image" src="https://github.com/user-attachments/assets/8d4a2116-ff6a-4d54-97d0-29eba58f5cac" />
+
+
+1. Looped Wheel Rack - small = 5 bikes | Medium = 7 | Large = 8
+2. Diamond wheel rack - small = 8 bikes | Large = 14
+3. U-shaped wheel rack - Small = 9 bikes
+4. Bicycle-shaped wheel rack = 2 bikes
+5. staggered post rack = 6
+6. rectangular rack = 2
+
+
