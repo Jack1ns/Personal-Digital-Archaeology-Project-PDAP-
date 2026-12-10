@@ -23,3 +23,13 @@ I was thinking of making two separate maps for how many locks are left behind an
 <img width="1881" height="1023" alt="image" src="https://github.com/user-attachments/assets/b00f523e-52cc-4fe8-bd40-ae29e3df572f" />
 
 <img width="1588" height="1014" alt="image" src="https://github.com/user-attachments/assets/3829ddda-9051-4c30-bb16-3be5b5d9e237" />
+
+<img width="974" height="880" alt="image" src="https://github.com/user-attachments/assets/cb27402f-9dda-4751-9357-4e5627e8226e" />
+<img width="1300" height="766" alt="image" src="https://github.com/user-attachments/assets/db5f1ffb-f65d-4bec-a8ae-c664b48e65a5" />
+<img width="1048" height="871" alt="image" src="https://github.com/user-attachments/assets/551116fd-f363-4019-8f2e-f11adebb6c7d" />
+
+
+material traces: 
+<img width="1036" height="886" alt="image" src="https://github.com/user-attachments/assets/012c6edd-a059-495b-9ebb-7020b7967c20" />
+<img width="1039" height="848" alt="image" src="https://github.com/user-attachments/assets/a87cf56b-6949-4647-a1fc-ad79d5fd936e" />
+
