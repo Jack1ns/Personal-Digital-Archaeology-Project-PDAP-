@@ -9,3 +9,10 @@ or basically what does the design, distribution and traces of bike racks around 
 challenges figuring out how to get my data in! i forgto how to use the xy to point tool in arcgis im using arcgis becasue i am more familiar with it. i had forgotten how to use it at the start of this semsester but becasue of the qgis trainging lab as well as some other classes where i had to use arcgis i have become a lot more familiar with it over this semeseter.by
 <img width="1901" height="1030" alt="image" src="https://github.com/user-attachments/assets/81db8f64-f8da-4bb7-bb8a-85e35529d9d8" />
 <img width="1901" height="1030" alt="image" src="https://github.com/user-attachments/assets/e26be5af-b887-4b70-929c-fe520d572d2f" />
+<img width="538" height="839" alt="image" src="https://github.com/user-attachments/assets/1c510007-a3e4-43e7-94aa-efc558241714" />
+
+I was thinking of making two seperate maps for how many locks are left behind and the size of th
+
+<img width="1880" height="1037" alt="image" src="https://github.com/user-attachments/assets/394ef81c-6117-43ed-be33-33d012103e11" />
+
+<img width="630" height="239" alt="image" src="https://github.com/user-attachments/assets/9fedecbd-997e-4ddd-a8d0-d087d9d7f8b8" />
