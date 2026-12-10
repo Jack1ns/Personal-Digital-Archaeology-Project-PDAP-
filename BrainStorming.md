@@ -19,3 +19,7 @@ I was thinking of making two separate maps for how many locks are left behind an
 
 
 <img width="1044" height="662" alt="image" src="https://github.com/user-attachments/assets/8325759f-0bba-4214-917d-c9d350d64c69" />
+
+<img width="1881" height="1023" alt="image" src="https://github.com/user-attachments/assets/b00f523e-52cc-4fe8-bd40-ae29e3df572f" />
+
+<img width="1588" height="1014" alt="image" src="https://github.com/user-attachments/assets/3829ddda-9051-4c30-bb16-3be5b5d9e237" />
