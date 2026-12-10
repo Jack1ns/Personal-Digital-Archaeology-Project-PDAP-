@@ -3,3 +3,9 @@ I want to look at a couple different things and I'm interested in what the data 
 so im wondering what can the design, spatial distribution, and traces of bike racks show about how cyclists interact with and use the physical spaces at Carleton University 
 or basically what does the design, distribution and traces of bike racks around campus show about the relationships between cyclists and the designed spacial environments at Carleton University 
 
+<img width="1900" height="1027" alt="image" src="https://github.com/user-attachments/assets/cf732df2-5d23-4355-9c70-2706e9a4e0d5" />
+
+
+challenges figuring out how to get my data in! i forgto how to use the xy to point tool in arcgis im using arcgis becasue i am more familiar with it. i had forgotten how to use it at the start of this semsester but becasue of the qgis trainging lab as well as some other classes where i had to use arcgis i have become a lot more familiar with it over this semeseter.by
+<img width="1901" height="1030" alt="image" src="https://github.com/user-attachments/assets/81db8f64-f8da-4bb7-bb8a-85e35529d9d8" />
+<img width="1901" height="1030" alt="image" src="https://github.com/user-attachments/assets/e26be5af-b887-4b70-929c-fe520d572d2f" />
